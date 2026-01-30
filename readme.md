@@ -3,6 +3,6 @@
 ## Various examples:
 - operators
 - exceptions
-- if examples
-- while examples
-- for examples
+- **_if_** examples
+- **_while_** examples
+- **_for_** examples
